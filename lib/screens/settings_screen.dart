@@ -40,6 +40,19 @@ class _SettingsState extends ConsumerState {
         children: [
           const ScreenTitle('Settings'),
           const SizedBox(height: 12.0),
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(12.0),
+            decoration: BoxDecoration(
+              color: const Color(0xFFFFF4E5),
+              borderRadius: BorderRadius.circular(8.0),
+            ),
+            child: const Text(
+              'Demo only. A real app must never contain Truv API keys or ask users for them: keep the keys on your backend.',
+              style: TextStyle(fontSize: 14, color: Color(0xFF663C00)),
+            ),
+          ),
+          const SizedBox(height: 12.0),
           DropdownButtonFormField<Backend>(
             decoration: const InputDecoration(
               border: OutlineInputBorder(),
