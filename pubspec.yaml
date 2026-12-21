@@ -15,7 +15,7 @@ publish_to: "none" # Remove this line if you wish to publish to pub.dev
 # In iOS, build-name is used as CFBundleShortVersionString while build-number used as CFBundleVersion.
 # Read more about iOS versioning at
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
-version: 1.0.0+1
+version: 2.0.0+2
 
 environment:
   sdk: ^3.14.0
@@ -39,9 +39,9 @@ dependencies:
   flutter_svg: ^2.5.0
   freezed_annotation: ^3.1.0
   json_annotation: ^4.12.0
-  truv_flutter:
+  truv_flutter: 2.0.0-rc.1
   # uncomment next line and remove version to use the local sdk
-    path: ../flutter-sdk
+    # path: ../flutter-sdk
 
   uuid: ^4.6.0
 
