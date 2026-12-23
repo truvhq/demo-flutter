@@ -705,10 +705,10 @@ packages:
     dependency: "direct main"
     description:
       name: truv_flutter
-      sha256: "8c3aba1c6e8e724eab95847f0dd5c2479bf399e11b78562fe18a5077bfd73505"
+      sha256: "0c7752f6843bf8f0662158cd591e6059ed9750793c63d01c3f8b79e01b63cfc1"
       url: "https://pub.dev"
     source: hosted
-    version: "2.0.0-rc.1"
+    version: "2.0.0"
   typed_data:
     dependency: transitive
     description:
